@@ -33,6 +33,7 @@ npm-debug.log*
 # Local tool settings and logs
 .claude/settings.local.json
 *.log
+AGENTS.md
 
 # Private project ideation and documentation
 /projects/Ideation/
