@@ -18,7 +18,9 @@ The original education application did not progress beyond ideation. Its central
 
 #### 1. [File Recompiler](./projects/Prototyping/MVP/File%20Recompiler/)
 
-**Problem:** File-processing tools often lock a single operation to a single format or workflow, forcing users to change tools as their needs change.  
+**Problem:** File-processing tools often lock a single operation to a single format or workflow, forcing users to change tools as their needs change. 
+This fixes that by decompiling and recompiling files into various formats. 
+**What it does:** It recompiles files into various formats for seamless editing and ease of navigation, especially for computer illiterate users. 
 **Outcome:** A working prototype that fulfilled its schematic by repurposing and repackaging the processing between input and output for different use cases.  
 **Highlights:** Portable file-processing pipeline · Input–process–output model · Reusable transformation logic
 
@@ -26,7 +28,9 @@ The original education application did not progress beyond ideation. Its central
 
 #### 2. [Joint Interactor](./projects/Prototyping/MVP/Joint%20Interactor/)
 
-**Problem:** Relationships between files, folders, and the operations performed on them are often hidden behind application-specific interfaces.  
+**Problem:** Relationships between files, folders, and the operations performed on them are often hidden behind application-specific interfaces. 
+This fixes that by making file connections visible on a graph/chart and allowing manipulation after the fact. 
+**What it does:** It creates seamless connections between files and file types in order to facilitate deeper internal understanding of what's happening behind a program's hood. 
 **Outcome:** A working prototype that fulfilled its schematic by treating files and folders as operators, connecting them before allowing processes to run between them.  
 **Highlights:** Operator-based interaction · Visible file relationships · Structured process execution
 
@@ -34,7 +38,10 @@ The original education application did not progress beyond ideation. Its central
 
 #### 3. [SAP Modifier](./projects/Prototyping/MVP/SAP%20Modifier/)
 
-**Problem:** Creative projects accumulate code, prose, references, and decisions across disconnected tools, making the underlying structure difficult to inspect and improve.  
+**Problem:** Creative projects accumulate code, prose, references, and decisions across disconnected tools, making the underlying structure difficult to inspect and improve. 
+This structures every one of those aspects into a single text file that enables the user to inspect each and even run code there and then. 
+**What it does:** It handles code, references and plain text in one format allowing the user to streamline their development. 
+It also uses custom instructions via 'Open .mwrite'. 
 **Outcome:** A working text-processing prototype that fulfilled its schematic by combining code as parameters, plain text as signal, and references as arms to develop and refine project schematics. Its intended range spans film scripts, product ideation logs, and other text-led projects.  
 **Highlights:** Signal–Arms–Parameters model · Mixed-content text processing · Iterative schematic development
 
@@ -42,7 +49,9 @@ The original education application did not progress beyond ideation. Its central
 
 #### 4. [Folder Replication](./projects/Prototyping/MVP/Folder%20Replication/)
 
-**Problem:** Conventional file navigation relies heavily on names, filters, and users already knowing what to search for.  
+**Problem:** Conventional file navigation relies heavily on names, filters, and users already knowing what to search for. 
+This solves that by making folders and files open in a progressive tree, as well as utilizing a highly specific keyword searchbar that can identify text or phrases embedded within folders/files. 
+**What it does:** It streamlines file navigation to allow for computer illiterate users to better, and more seamlessly navigate their local spaces.  
 **Outcome:** A working prototype that fulfilled its schematic by exploring how folders can be sorted and reproduced according to their contents, not only their names.  
 **Highlights:** Content-aware organisation · Folder-level processing · Alternatives to name-based retrieval
 
