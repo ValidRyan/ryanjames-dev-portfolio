@@ -1,8 +1,8 @@
-# [Your Name]
+# RYAN JAMES RIAKO OKELLO 
 
 **Software Architect & Prototype Engineer** | System Design · AI-Accelerated Development · Creative Systems Mapping
 
-Nairobi, Kenya · [your.email@example.com](mailto:your.email@example.com) · [LinkedIn](https://linkedin.com/in/yourprofile) · [Portfolio Site](https://yourusername.github.io)
+Nairobi, Kenya · [pgryan10@gmail.com](mailto:pgryan10@gmail.com) · [LinkedIn](www.linkedin.com/in/ryan-riako-336439335) · [Portfolio Site](https://validryan.github.io/ryanjames-dev-portfolio/)
 
 ---
 
@@ -73,6 +73,6 @@ The result is a documented progression from computer-literacy research to practi
 
 Open to junior and entry-level software engineering, architecture, full-stack, and related roles in Nairobi—on-site, hybrid, or remote.
 
-📧 [your.email@example.com](mailto:your.email@example.com)  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile)  
+📧 [pgryan10@gmail.com](mailto:pgryan10@gmail.com)  
+🔗 [LinkedIn](www.linkedin.com/in/ryan-riako-336439335)  
 📂 This repository contains source code, diagrams, and process documentation for the featured projects.
