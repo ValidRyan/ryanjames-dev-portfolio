@@ -2,7 +2,7 @@
 
 **Software Architect & Prototype Engineer** | System Design · AI-Accelerated Development · Creative Systems Mapping
 
-Nairobi, Kenya · [pgryan10@gmail.com](mailto:pgryan10@gmail.com) · [LinkedIn](www.linkedin.com/in/ryan-riako-336439335) · [Portfolio Site](https://validryan.github.io/ryanjames-dev-portfolio/)
+Nairobi, Kenya · [pgryan10@gmail.com](mailto:pgryan10@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ryan-riako-336439335) · [Portfolio Site](https://validryan.github.io/ryanjames-dev-portfolio/)
 
 ---
 
@@ -74,5 +74,5 @@ The result is a documented progression from computer-literacy research to practi
 Open to junior and entry-level software engineering, architecture, full-stack, and related roles in Nairobi—on-site, hybrid, or remote.
 
 📧 [pgryan10@gmail.com](mailto:pgryan10@gmail.com)  
-🔗 [LinkedIn](www.linkedin.com/in/ryan-riako-336439335)  
+🔗 [LinkedIn](https://www.linkedin.com/in/ryan-riako-336439335)  
 📂 This repository contains source code, diagrams, and process documentation for the featured projects.
